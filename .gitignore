@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+.pytest_cache/
+
+# Environment & local DB
+.venv/
+.env
+data/data_agent.db
+*.png
+.DS_Store
